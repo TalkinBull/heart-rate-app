@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Capacitor
+ios/App/Pods/
+ios/App/build/
+ios/App/DerivedData/
+*.xcworkspace
+!*.xcworkspace
+xcuserdata/
+
+# Logs
+*.log
+npm-debug.log*
